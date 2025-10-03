@@ -1,0 +1,31 @@
+{
+  "name": "smart-peer-installer",
+  "version": "1.0.0",
+  "description": "Install npm packages smartly with automatic legacy peer dependency handling",
+  "bin": {
+    "smart-peer-installer": "./bin/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/I-Diptiranjan/smart-peer-installer.git"
+  },
+  "keywords": [
+    "npm",
+    "peerDependencies",
+    "legacy",
+    "cli",
+    "installer"
+  ],
+  "author": "Diptiranjan Sahoo",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "execa": "^7.2.0",
+    "semver": "^7.7.2"
+  }
+}
